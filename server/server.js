@@ -22,7 +22,9 @@ app.use((err, req, res, next) => {
   res.status(err.status || 500).json({ message: err.message });
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, (err) => {
+  if (err) throw err; // for example when the port is already in use
+
   console.log(`Server running on http://localhost:${PORT}`);
 
   // load the products now so the first page visit is not slow

@@ -23,14 +23,12 @@ Then open http://localhost:5173. The server runs on port 5000.
 
 ## Screenshots
 
-These are also on the `/screenshots` page of the app.
+![Product list](screenshots/home.png)
+![Search results](screenshots/search.png)
+![Product details](screenshots/details.png)
+![Cart](screenshots/cart.png)
 
-![Product list](client/public/screenshots/home.png)
-![Search results](client/public/screenshots/search.png)
-![Product details](client/public/screenshots/details.png)
-![Cart](client/public/screenshots/cart.png)
-
-<img src="client/public/screenshots/home-mobile.png" alt="Product list on mobile" width="250"> <img src="client/public/screenshots/details-mobile.png" alt="Product details on mobile" width="250"> <img src="client/public/screenshots/cart-mobile.png" alt="Cart on mobile" width="250">
+<img src="screenshots/home-mobile.png" alt="Product list on mobile" width="250"> <img src="screenshots/details-mobile.png" alt="Product details on mobile" width="250"> <img src="screenshots/cart-mobile.png" alt="Cart on mobile" width="250">
 
 ## API
 

@@ -5,7 +5,6 @@ import Navbar from "./components/Navbar";
 import ProductList from "./components/ProductList";
 import ProductDetails from "./components/ProductDetails";
 import Cart from "./components/Cart";
-import Screenshots from "./components/Screenshots";
 
 const emptySummary = { totalItems: 0, totalQuantity: 0, totalPrice: 0 };
 
@@ -84,7 +83,6 @@ function App() {
               />
             }
           />
-          <Route path="/screenshots" element={<Screenshots />} />
           <Route
             path="*"
             element={

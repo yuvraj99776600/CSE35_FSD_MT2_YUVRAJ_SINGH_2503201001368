@@ -9,12 +9,9 @@ function Navbar({ cartCount }) {
           Shopping Cart
         </Link>
         <SearchBar />
-        <nav className="nav-links">
-          <Link to="/screenshots">Screenshots</Link>
-          <Link to="/cart" className="cart-link">
-            Cart <span className="cart-count">{cartCount}</span>
-          </Link>
-        </nav>
+        <Link to="/cart" className="cart-link">
+          Cart <span className="cart-count">{cartCount}</span>
+        </Link>
       </div>
     </header>
   );
